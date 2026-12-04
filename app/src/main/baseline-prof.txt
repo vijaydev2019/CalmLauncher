@@ -1,0 +1,9 @@
+# Hand-written baseline profile rules: precompile the launcher's own code and the Compose paths used at
+# startup so first frames avoid the interpreter. Replace with a generated profile once Macrobenchmark
+# is set up (see docs/PROFILING.md).
+HSPLcom/calm/launcher/**->**(**)**
+HSPLandroidx/compose/runtime/**->**(**)**
+HSPLandroidx/compose/ui/**->**(**)**
+HSPLandroidx/compose/foundation/lazy/**->**(**)**
+HSPLandroidx/compose/material3/**->**(**)**
+Lcom/calm/launcher/**;
